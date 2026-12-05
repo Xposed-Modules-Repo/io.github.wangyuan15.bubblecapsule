@@ -27,14 +27,14 @@
 
 ## 已知限制
 
-- 悬浮窗做不了真背景模糊；
+- 胶囊真背景模糊走系统 `setBackgroundBlurRadius`：Flyme 12 实测可用，其它 ROM 未逐一验证；不可用时自动退回快照磨砂。
 - 高德导航转向图标靠命中探测，命中率因版本而异；导航信息优先推 Flyme 实况；
 - HyperOS 桌面（启动器）上胶囊盒可能点不动、音乐在播时花瓣消失后别处重冒，尚未适配；
 - 免提走系统侧 `AudioSystem.setForceUse`，个别 ROM 会拦截，此时按钮状态会变但路由不一定跟着变（诊断里有读回值）。
 
 ## 版本
 
-当前 1.03.23（vc291）。包名 `io.github.wangyuan15.bubblecapsule`，minSdk 26 / targetSdk 34，APK 约 1.2 MB（R8 只收缩第三方库、模块自身整包保留，且关闭了代码优化）。
+当前 1.03.69（vc337）。包名 `io.github.wangyuan15.bubblecapsule`，minSdk 26 / targetSdk 34，APK 约 1.33 MB（R8 只收缩第三方库、模块自身整包保留，且关闭了代码优化）。
 
 > 从旧包名 `com.example.dynamicislandxposed` 升级需要先卸载旧版：包名变了就是另一个应用，设置不会保留，LSPosed 里也要重新启用。
 
